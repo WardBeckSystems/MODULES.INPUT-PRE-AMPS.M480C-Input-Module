@@ -16,6 +16,8 @@ Ward-Beck Systems M480C, 1982|15. Wiki page: [M480C on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [22 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [5 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1982 - M480C - P02 - 1-1.jpg](MANUALS/1982%20-%20M480C%20-%20P02%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
