@@ -18,4 +18,4 @@ Comes with two spare as well as a robust power supply.
 Don’t really want to part with these but trying to fund another project.
 Toronto, ON · Location is approximate
 
-![M480C - Input Module - 1378538363874098 - 01.jpg](<M480C - Input Module - 1378538363874098 - 01.jpg>)
+![M480C - Input Module - 1378538363874098 - 01.jpg](<1378538363874098 - 01.jpg>)

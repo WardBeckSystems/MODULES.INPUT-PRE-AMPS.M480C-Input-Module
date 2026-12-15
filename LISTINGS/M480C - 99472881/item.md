@@ -24,11 +24,11 @@ Fully working - serviced 20 odd years ago by an ex beeb tech then Very well look
 I think this is the only 4 channel M480c for sale on the hinternet atm - so pretty rare, especially over here in Blighty. 
 Put some real deal loveliness in your studio - you'll be smiling at the results!
 
-![M480C - Input Module - 99472881 - 01.jpg](<M480C - Input Module - 99472881 - 01.jpg>)
-![M480C - Input Module - 99472881 - 02.jpg](<M480C - Input Module - 99472881 - 02.jpg>)
-![M480C - Input Module - 99472881 - 03.jpg](<M480C - Input Module - 99472881 - 03.jpg>)
-![M480C - Input Module - 99472881 - 04.jpg](<M480C - Input Module - 99472881 - 04.jpg>)
-![M480C - Input Module - 99472881 - 05.jpg](<M480C - Input Module - 99472881 - 05.jpg>)
-![M480C - Input Module - 99472881 - 06.jpg](<M480C - Input Module - 99472881 - 06.jpg>)
-![M480C - Input Module - 99472881 - 07.jpg](<M480C - Input Module - 99472881 - 07.jpg>)
-![M480C - Input Module - 99472881 - 08.jpg](<M480C - Input Module - 99472881 - 08.jpg>)
+![M480C - Input Module - 99472881 - 01.jpg](<99472881 - 01.jpg>)
+![M480C - Input Module - 99472881 - 02.jpg](<99472881 - 02.jpg>)
+![M480C - Input Module - 99472881 - 03.jpg](<99472881 - 03.jpg>)
+![M480C - Input Module - 99472881 - 04.jpg](<99472881 - 04.jpg>)
+![M480C - Input Module - 99472881 - 05.jpg](<99472881 - 05.jpg>)
+![M480C - Input Module - 99472881 - 06.jpg](<99472881 - 06.jpg>)
+![M480C - Input Module - 99472881 - 07.jpg](<99472881 - 07.jpg>)
+![M480C - Input Module - 99472881 - 08.jpg](<99472881 - 08.jpg>)

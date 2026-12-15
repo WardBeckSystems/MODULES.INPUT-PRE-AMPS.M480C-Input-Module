@@ -46,11 +46,11 @@ Don't be afraid to make offers!
 
 Thanks for looking!
 
-![M480C - Input Module - 85660329 - 01.jpg](<M480C - Input Module - 85660329 - 01.jpg>)
-![M480C - Input Module - 85660329 - 02.jpg](<M480C - Input Module - 85660329 - 02.jpg>)
-![M480C - Input Module - 85660329 - 03.jpg](<M480C - Input Module - 85660329 - 03.jpg>)
-![M480C - Input Module - 85660329 - 04.jpg](<M480C - Input Module - 85660329 - 04.jpg>)
-![M480C - Input Module - 85660329 - 05.jpg](<M480C - Input Module - 85660329 - 05.jpg>)
-![M480C - Input Module - 85660329 - 06.jpg](<M480C - Input Module - 85660329 - 06.jpg>)
-![M480C - Input Module - 85660329 - 07.jpg](<M480C - Input Module - 85660329 - 07.jpg>)
-![M480C - Input Module - 85660329 - 08.jpg](<M480C - Input Module - 85660329 - 08.jpg>)
+![M480C - Input Module - 85660329 - 01.jpg](<85660329 - 01.jpg>)
+![M480C - Input Module - 85660329 - 02.jpg](<85660329 - 02.jpg>)
+![M480C - Input Module - 85660329 - 03.jpg](<85660329 - 03.jpg>)
+![M480C - Input Module - 85660329 - 04.jpg](<85660329 - 04.jpg>)
+![M480C - Input Module - 85660329 - 05.jpg](<85660329 - 05.jpg>)
+![M480C - Input Module - 85660329 - 06.jpg](<85660329 - 06.jpg>)
+![M480C - Input Module - 85660329 - 07.jpg](<85660329 - 07.jpg>)
+![M480C - Input Module - 85660329 - 08.jpg](<85660329 - 08.jpg>)

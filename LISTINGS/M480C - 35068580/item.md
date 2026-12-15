@@ -19,9 +19,9 @@ They're wired for 115V, but I will rewire to 220V at the customer's request. Int
 I charge actual shipping so if estimates at excessive I'll reimburse the difference.
 Thanks for looking.
 
-![M480C - Input Module - 35068580 - 01.jpg](<M480C - Input Module - 35068580 - 01.jpg>)
-![M480C - Input Module - 35068580 - 02.jpg](<M480C - Input Module - 35068580 - 02.jpg>)
-![M480C - Input Module - 35068580 - 03.jpg](<M480C - Input Module - 35068580 - 03.jpg>)
-![M480C - Input Module - 35068580 - 04.jpg](<M480C - Input Module - 35068580 - 04.jpg>)
-![M480C - Input Module - 35068580 - 05.jpg](<M480C - Input Module - 35068580 - 05.jpg>)
-![M480C - Input Module - 35068580 - 06.jpg](<M480C - Input Module - 35068580 - 06.jpg>)
+![M480C - Input Module - 35068580 - 01.jpg](<35068580 - 01.jpg>)
+![M480C - Input Module - 35068580 - 02.jpg](<35068580 - 02.jpg>)
+![M480C - Input Module - 35068580 - 03.jpg](<35068580 - 03.jpg>)
+![M480C - Input Module - 35068580 - 04.jpg](<35068580 - 04.jpg>)
+![M480C - Input Module - 35068580 - 05.jpg](<35068580 - 05.jpg>)
+![M480C - Input Module - 35068580 - 06.jpg](<35068580 - 06.jpg>)
